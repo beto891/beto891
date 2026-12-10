@@ -1,7 +1,7 @@
 👋Olá, sou **Ediberto**,
 <br>
 
-Análise de Dados e Automação de Sistemas. Sou formado em Análise de sistemas com foco em arquitetura de dados e processos ETL. Tenho experiência em transformação de dados complexos e desenvolvimento de ferramentas de web scraping para automatizar a coleta e o processamento de informações.
+Sou formado em Análise de sistemas com foco em arquitetura de dados e processos ETL. Tenho experiência em transformação de dados complexos e desenvolvimento de ferramentas de web scraping para automatizar a coleta e o processamento de informações.
 <br>
 
 ### 🐍 Linguagens de Programação & Análise Estatística
